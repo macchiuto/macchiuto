@@ -1,26 +1,32 @@
-# Hi there! 👋  
-I'm a 3rd year Data Science student at BINUS University with a strong interest in turning raw, unstructured information into clear insights and practical solutions. My journey started from handling complex organizational workflows, where I learned how much clarity good data can bring... and that curiosity pushed me deeper into analytics and machine learning.
+# ✨ Hi, welcome to my GitHub!  
+I'm a 3rd-year Data Science student at BINUS University with a growing passion for transforming raw information into clarity and actionable insight. My interest in data started when I was handling complex organizational workflows, and realizing how the right structure can completely change how decisions get made. That curiosity naturally led me deeper into analytics, machine learning, and problem-solving through data.
 
-I’m currently sharpening my skills through hands-on projects in Python, SQL, and exploratory analysis, while exploring how models and data pipelines support real product decisions. I enjoy working through messy datasets, structuring them, and transforming them into something understandable and actionable.
+I’m currently building end-to-end analytical skills through hands-on projects: cleaning datasets, exploring patterns, developing simple models, and learning how data pipelines support real product decisions. I enjoy working through messy problems, breaking them down, and turning them into something understandable.
+
+---
 
 ## 🔧 Tech Stack & Skills
-- **Python for Data Science** — Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn  
-- **SQL (MySQL)** — querying, filtering, data exploration  
-- **R Programming** — tidyverse basics, visualization  
+- **Python for Data Science** · Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn  
+- **SQL (MySQL)** · querying, filtering, analytical functions  
+- **R Programming** · tidyverse, visualization  
+- **EDA & Statistical Thinking**  
 - **Data Cleaning & Feature Engineering**  
-- **Exploratory Data Analysis & Statistical Thinking**  
-- **Machine Learning** — regression, classification, evaluation  
-- **Version Control** — Git & GitHub  
-- **Tools** — Jupyter Notebook, Google Sheets, Excel  
+- **Machine Learning** · regression, classification, evaluation  
+- **Version Control** · Git & GitHub  
+- **Tools** · Jupyter Notebook, Google Sheets, Excel  
+
+---
 
 ## 🚀 What I'm Currently Learning
-- Stronger SQL for analytics  
-- Building dashboards and structured reports  
-- ML model optimization and experimentation  
-- Early exposure to data engineering workflows  
+- Advanced SQL for analytics workflows  
+- Dashboarding and structured reporting  
+- ML experimentation & model optimization  
+- Early exposure to data engineering concepts  
+
+---
 
 ## 🔗 Connect With Me
-For my full experience, resume highlights, and professional updates:  
-👉 **[LinkedIn – Syalista Galuh Nadira](https://www.linkedin.com/in/syalistanadira/)**
+See more of my experience, resume details, and professional updates here:  
+👉 **[LinkedIn – Syalista Galuh Nadira](https://www.linkedin.com/in/syalistanadira/)**  
 
-Thanks for visiting my GitHub! I'm always open to learning, collaborating, and connecting.
+Thanks for stopping by! I'm always open to learning and connecting.
