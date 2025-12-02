@@ -28,5 +28,6 @@ I’m currently building end-to-end analytical skills through hands-on projects:
 ## 🔗 Connect With Me
 See more of my experience, resume details, and professional updates here:  
 👉 **[LinkedIn – Syalista Galuh Nadira](https://www.linkedin.com/in/syalistanadira/)**  
+👉 **[My updated resume](https://drive.google.com/drive/folders/1BQ1XdqChgo4ZUPnzzaKTOTXLEPXQUQOa?usp=sharing)**  
 
 Thanks for stopping by! I'm always open to learning and connecting.
