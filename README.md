@@ -1,5 +1,5 @@
 # ✨ Hi, welcome to my GitHub!  
-I'm a 3rd-year Data Science student at BINUS University with a growing passion for transforming raw information into clarity and actionable insight. My interest in data started when I was handling complex organizational workflows, and realizing how the right structure can completely change how decisions get made. That curiosity naturally led me deeper into analytics, machine learning, and problem-solving through data.
+I'm a 3rd-year Data Science student with a growing passion for transforming raw information into clarity and actionable insight. My interest in data started when I was handling complex organizational workflows, and realizing how the right structure can completely change how decisions get made. That curiosity naturally led me deeper into analytics, machine learning, and problem-solving through data.
 
 I’m currently building end-to-end analytical skills through hands-on projects: cleaning datasets, exploring patterns, developing simple models, and learning how data pipelines support real product decisions. I enjoy working through messy problems, breaking them down, and turning them into something understandable.
 
